@@ -9,12 +9,11 @@ ITACA3 es el sistema con el que el centro gestiona la información académica, e
 
 !!! info "Punto de partida de la sesión"
 
-    El escritorio de ITACA3 reúne los accesos de gestión de centro, gestión docente y trámites y servicios. El portal y los manuales de ITACA describen el sistema, y el Sway Plataformes TIC per al personal docent recorre las plataformas del profesorado.
+    El escritorio de ITACA3 reúne los accesos de gestión de centro, gestión docente y trámites y servicios. El portal y los manuales de ITACA describen el sistema.
 
     - :material-monitor: [Acceso directo a ITACA3](https://itaca3.edu.gva.es/escriptori/)
     - :material-book-open-page-variant: [Portal de ITACA](https://portal.edu.gva.es/itaca/es/)
     - :material-book-open-page-variant: [Manuales de ITACA](https://portal.edu.gva.es/itaca/es/manuales_itaca/)
-    - :material-presentation-play: [Plataformes TIC per al personal docent](https://sway.office.com/BXHUfqCtnkWxgTnN)
 
 <figure markdown="span">
   ![Panel de inicio de ITACA3, con los bloques Gestión de centro, Gestión docente y Trámites y servicios](../img/sesion-2/itaca3-panel.png)
@@ -90,8 +89,6 @@ La gestión docente agrupa el aula virtual, las tareas de la clase y el seguimie
 
     - Aules es el aula virtual de la Conselleria.
     - El profesorado la usa para las aulas virtuales del centro.
-
-    - :material-book-open-page-variant: [Aules](https://portal.edu.gva.es/aules/)
 
 ??? note "Leer más"
 
@@ -211,7 +208,7 @@ Trámites y servicios agrupa las oficinas del expediente docente, de la formaci�
 
     La guía de formación de OVIDOC separa esa inscripción del historial que se consulta en la propia oficina, y la página de oferta formativa confirma que el procedimiento de solicitud de cursos pasa por OVIFOR. Una vez dentro, se localiza en la oferta una actividad de formación permanente con la inscripción abierta. No hace falta completar la inscripción para comprobar que la actividad está abierta.
 
-## Tarea de casa
+## Tarea online
 
 !!! abstract "En este apartado"
 

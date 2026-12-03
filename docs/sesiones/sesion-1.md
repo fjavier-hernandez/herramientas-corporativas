@@ -10,11 +10,9 @@ La identidad digital es la cuenta corporativa con la que el profesorado entra en
 
 !!! info "Punto de partida de la sesión"
 
-    Los manuales de la identidad digital reúnen la contraseña, la autenticación multifactor, el correo, las listas y los buzones. El Sway Plataformes TIC per al personal docent recorre las plataformas del profesorado.
+    Los manuales de la identidad digital reúnen la contraseña, la autenticación multifactor, el correo, las listas y los buzones.
 
     - :material-book-open-page-variant: [Página de manuales de Identitat Digital](https://portal.edu.gva.es/identitatdigital/es/manuales/)
-    - :material-presentation-play: [Plataformes TIC per al personal docent](https://sway.office.com/BXHUfqCtnkWxgTnN)
-
 
 ## La contraseña
 
@@ -29,7 +27,7 @@ La identidad digital es la cuenta corporativa con la que el profesorado entra en
     - :material-school: [Guía del seminario sobre el cambio y la recuperación de la contraseña](https://sway.cloud.microsoft/Jewpk37vJqCsGYXB)
     - :material-monitor: [Autoservicio de cambio de contraseña](https://acces.edu.gva.es/sso/ad/ad.change.xhtml)
     - :material-monitor: [Formulario de recuperación de la contraseña](https://acces.edu.gva.es/sso/ad/ad.forgot.xhtml)
-    - :material-presentation-play: [Plataformes TIC per al personal docent](https://sway.office.com/BXHUfqCtnkWxgTnN)
+
 
 ??? note "Leer más"
 
@@ -50,15 +48,15 @@ La identidad digital es la cuenta corporativa con la que el profesorado entra en
     - :material-book-open-page-variant: [Guía oficial de autenticación multifactor](https://portal.edu.gva.es/identitatdigital/es/id-autenticacion-multifactor/)
     - :material-monitor: [Información de seguridad de la cuenta](https://myaccount.microsoft.com/)
     - :material-school: [Guía del seminario sobre la autenticación multifactor](https://sway.cloud.microsoft/qFfQRI4QnCy3JJrF)
-    - :material-presentation-play: [Plataformes TIC per al personal docent](https://sway.office.com/BXHUfqCtnkWxgTnN)
+
 
 ??? note "Leer más"
 
     La autenticación multifactor (MFA) es una segunda comprobación, además de la contraseña. El servicio pide algo que solo tiene la persona titular en ese momento, como una confirmación en el móvil o un código de un solo uso. Aunque otra persona llegue a conocer la contraseña, no entra en la cuenta si no supera esa prueba.
 
-    Según la [guía oficial de autenticación multifactor](https://portal.edu.gva.es/identitatdigital/es/id-autenticacion-multifactor/), el doble factor del correo y de Microsoft 365 y el de ITACA, el sistema de información de la gestión educativa, son totalmente independientes: configurar uno no configura el otro. En la aplicación Authenticator se distinguen con claridad. El de Microsoft 365 aparece con el correo corporativo y el nombre «Conselleria d'Educación», y se autoriza con una notificación en el móvil. El de ITACA aparece como «GVA Educación» y funciona con un código de verificación. Conviene revisar los dos, porque dejar configurado solo uno deja el otro pendiente.
+    Según la guía oficial de autenticación multifactor, el doble factor del correo y de Microsoft 365 y el de ITACA, el sistema de información de la gestión educativa, son totalmente independientes: configurar uno no configura el otro. En la aplicación Authenticator se distinguen con claridad. El de Microsoft 365 aparece con el correo corporativo y el nombre «Conselleria d'Educación», y se autoriza con una notificación en el móvil. El de ITACA aparece como «GVA Educación» y funciona con un código de verificación. Conviene revisar los dos, porque dejar configurado solo uno deja el otro pendiente.
 
-    Los métodos se gestionan en la [información de seguridad de la cuenta](https://myaccount.microsoft.com/), y la guía oficial indica que el alta no puede hacerse desde el extranjero. La llamada y el mensaje de texto se retiran el 1 de febrero de 2027, así que hace falta otro método de los que el servicio mantiene, como una aplicación de autenticación, KeePassXC o una extensión del navegador.
+    Los métodos se gestionan en la información de seguridad de la cuenta, y la guía oficial indica que el alta no puede hacerse desde el extranjero. La llamada y el mensaje de texto se retiran el 1 de febrero de 2027, así que hace falta otro método de los que el servicio mantiene, como una aplicación de autenticación, KeePassXC o una extensión del navegador.
 
     Si se cambia de móvil y todavía queda otro método, se entra con él, se da de baja el aparato antiguo y se registra el nuevo desde ese mismo apartado. Si se ha perdido el único método y no hay forma de entrar, no se usa la contraseña ni el código de otra persona: se abre una incidencia en el SAI para restablecer el acceso.
 
@@ -76,7 +74,7 @@ La identidad digital es la cuenta corporativa con la que el profesorado entra en
     - :material-book-open-page-variant: [«Listas de contactos y grupo de correo del claustro»](https://sway.office.com/hfQ8xqetOkpyX1Xg?ref=Link&loc=play)
     - :material-book-open-page-variant: [«Correo del claustro con varios buzones»](https://sway.office.com/AvY5G0OauDB5zLeT?ref=Link&loc=play)
     - :material-book-open-page-variant: [«Buzones compartidos: gestión y uso»](https://portal.edu.gva.es/identitatdigital/es/id-buzones-compartidos-gestion-y-uso/)
-    - :material-presentation-play: [Plataformes TIC per al personal docent](https://sway.office.com/BXHUfqCtnkWxgTnN)
+
 
 ??? note "Leer más"
 
@@ -86,9 +84,9 @@ La identidad digital es la cuenta corporativa con la que el profesorado entra en
 
     La copia oculta (CCO) tiene otro uso. Sirve cuando un mismo aviso debe llegar a varias personas y no hay motivo para que cada una vea las direcciones de las demás, como en un envío a un grupo que no comparte buzón. No es la herramienta habitual para escribir al claustro. Si ese envío se repite, lo adecuado es una lista de distribución mantenida por el centro: un CCO preparado a mano cada vez se queda desactualizado, y es fácil olvidar a alguien o añadir a quien no correspondía.
 
-    Conviene distinguir tres recursos que se parecen en el nombre y no en la función. Las listas de contactos de Outlook en la web las crea cada docente a mano en su propio buzón, para agrupar a las personas con las que escribe a menudo; son personales, el resto del centro no las ve y no se actualizan solas, como explica la [ayuda de Microsoft para crear, editar o eliminar una lista de contactos](https://support.microsoft.com/es-es/outlook/people/create-edit-or-delete-a-contact-list-or-contact-group-in-outlook). El grupo Claustro aparece en Outlook y sus miembros se actualizan solos desde ITACA, según la [pregunta frecuente sobre el envío al claustro](https://portal.edu.gva.es/identitatdigital/es/como-pudo-enviar-o-reenviar-un-correo-electronico-a-todo-el-claustro/) y la guía [«Correo del claustro con varios buzones»](https://sway.office.com/AvY5G0OauDB5zLeT).
+    Conviene distinguir tres recursos que se parecen en el nombre y no en la función. Las listas de contactos de Outlook en la web las crea cada docente a mano en su propio buzón, para agrupar a las personas con las que escribe a menudo; son personales, el resto del centro no las ve y no se actualizan solas, como explica la [ayuda de Microsoft para crear, editar o eliminar una lista de contactos](https://support.microsoft.com/es-es/outlook/people/create-edit-or-delete-a-contact-list-or-contact-group-in-outlook). El grupo Claustro aparece en Outlook y sus miembros se actualizan solos desde ITACA, según la [pregunta frecuente sobre el envío al claustro](https://portal.edu.gva.es/identitatdigital/es/como-pudo-enviar-o-reenviar-un-correo-electronico-a-todo-el-claustro/) y la guía «Correo del claustro con varios buzones».
 
-    La dirección de ese grupo se puede guardar como contacto. Un docente no puede crear grupos nuevos, como indica la guía [«Listas de contactos y grupo de correo del claustro»](https://sway.office.com/hfQ8xqetOkpyX1Xg). Los buzones compartidos son una tercera pieza: una dirección común que varias personas pueden leer, y desde la que pueden responder. Resultan útiles para el equipo directivo, porque el mensaje llega al cargo y no a la cuenta personal de quien lo ocupa en ese momento.
+    La dirección de ese grupo se puede guardar como contacto. Un docente no puede crear grupos nuevos, como indica la guía «Listas de contactos y grupo de correo del claustro». Los buzones compartidos son una tercera pieza: una dirección común que varias personas pueden leer, y desde la que pueden responder. Resultan útiles para el equipo directivo, porque el mensaje llega al cargo y no a la cuenta personal de quien lo ocupa en ese momento.
 
     Un correo de suplantación de identidad, también llamado phishing, imita a un remitente de confianza para obtener una contraseña, un dato o un clic. Suele apurar a actuar enseguida, usa un saludo genérico, incluye un enlace que casi coincide con una dirección conocida o adjunta un archivo que no se esperaba. Hay que leer la dirección del remitente completa, y no solo el nombre que se muestra delante. Una petición de contraseña por correo es, por sí misma, motivo para no contestar y para tratar el mensaje como sospechoso. Ante la duda, no se abre el enlace ni se responde al mensaje: se pregunta por el chat del centro o por un canal ya conocido y, si cabe la posibilidad de que la cuenta se haya visto comprometida, se cambia la contraseña y se comunica al SAI.
 
@@ -103,7 +101,6 @@ La identidad digital es la cuenta corporativa con la que el profesorado entra en
     - El archivo tiene que ser PNG, JPG o GIF y ocupar menos de 4 MB. Después de guardarla, puede tardar hasta 24 horas en verse en todas las aplicaciones.
 
     - :material-book-open-page-variant: [Agregar o actualizar la imagen de perfil profesional o educativa](https://support.microsoft.com/es-es/accounts-billing/work-school/add-or-update-your-work-or-school-profile-picture)
-    - :material-monitor: [Mi cuenta](https://myaccount.microsoft.com)
 
 ??? note "Leer más"
 
@@ -134,7 +131,7 @@ La identidad digital es la cuenta corporativa con la que el profesorado entra en
     - La cuenta es personal, queda reservada a la docencia y a la administración educativa, y sin la autenticación multifactor no puede usarse fuera de la red corporativa.
     - Trabajar con ella es la forma de proteger los datos del alumnado y de usar los medios que el centro tiene dispuestos.
 
-    - :material-presentation-play: [Plataformes TIC per al personal docent](https://sway.office.com/BXHUfqCtnkWxgTnN)
+
     - :material-book-open-page-variant: [Portal de Identitat Digital](https://portal.edu.gva.es/identitatdigital/es/)
     - :material-book-open-page-variant: [Uso de la cuenta fuera de la red corporativa](https://portal.edu.gva.es/identitatdigital/es/%f0%9f%91%a9%f0%9f%92%bb%f0%9f%91%a8%f0%9f%92%bb-identidad-digital/)
 
@@ -144,13 +141,13 @@ La identidad digital es la cuenta corporativa con la que el profesorado entra en
 
     Esto vale también para el profesorado de Formación Profesional. Las [instrucciones de Formación Profesional para el curso 2026-2027](https://dogv.gva.es/datos/2026/07/20/pdf/2026_24495_es.pdf) (Resolución de 16 de julio de 2026, DOGV núm. 10408, de 20 de julio de 2026) no tienen un apartado propio sobre herramientas corporativas ni sobre identidad digital. Sin embargo, su apartado 1, dedicado al ámbito de aplicación, establece que en las cuestiones que no contemplan se aplica lo dispuesto en las instrucciones de Educación Secundaria Obligatoria y Bachillerato del mismo curso. Por tanto, los criterios sobre el uso de las herramientas de la Conselleria, la identidad digital y la protección de datos que recogen los apartados 11.1.2, 11.1.2.3 y 11.1.4 de aquellas se aplican igualmente a todo el claustro.
 
-    Hay, además, una razón práctica de seguridad. La [Instrucción de servicio 4/2025](https://ceice.gva.es/documents/161634279/390142986/4.2025_CAS.pdf/3f520672-32ae-2147-a696-e5651b6a366c) regula el uso de esa identidad digital y deja claro que la cuenta solo puede emplearse para docencia y administración educativa, nunca para fines personales ni empresariales, y que es estrictamente personal: no se comparte con terceros. El [portal de Identitat Digital](https://portal.edu.gva.es/identitatdigital/es/) exige, además, configurar la autenticación multifactor (MFA, el «doble factor»): si no está activa, [no se puede usar la cuenta desde fuera de la red corporativa](https://portal.edu.gva.es/identitatdigital/es/%f0%9f%91%a9%f0%9f%92%bb%f0%9f%91%a8%f0%9f%92%bb-identidad-digital/), tampoco desde un dispositivo personal. Esa medida reduce el riesgo de que alguien suplante la identidad de un docente y acceda a datos del alumnado o del centro.
+    Hay, además, una razón práctica de seguridad. La [Instrucción de servicio 4/2025](https://ceice.gva.es/documents/161634279/390142986/4.2025_CAS.pdf/3f520672-32ae-2147-a696-e5651b6a366c) regula el uso de esa identidad digital y deja claro que la cuenta solo puede emplearse para docencia y administración educativa, nunca para fines personales ni empresariales, y que es estrictamente personal: no se comparte con terceros. El portal de Identitat Digital exige, además, configurar la autenticación multifactor (MFA, el «doble factor»): si no está activa, no se puede usar la cuenta desde fuera de la red corporativa, tampoco desde un dispositivo personal. Esa medida reduce el riesgo de que alguien suplante la identidad de un docente y acceda a datos del alumnado o del centro.
 
     El marco legal de protección de datos apunta en la misma dirección. El [Reglamento general de protección de datos (RGPD)](https://www.boe.es/doue/2016/119/L00001-00088.pdf), en el artículo 5.1.f, obliga a tratar los datos con integridad y confidencialidad, y el artículo 32 exige medidas técnicas y organizativas adecuadas al riesgo. La [disposición adicional vigesimotercera de la Ley Orgánica 2/2006, de Educación (LOE)](https://www.boe.es/buscar/act.php?id=BOE-A-2006-7899#davigesimotercera), recuerda que en el tratamiento de los datos del alumnado deben aplicarse normas que garanticen su seguridad y confidencialidad, y que el profesorado queda sujeto al deber de sigilo. Por su parte, el [artículo 83 de la Ley Orgánica 3/2018, de Protección de Datos Personales y garantía de los derechos digitales (LOPDGDD)](https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673), reconoce el derecho a una educación digital segura y respetuosa con la intimidad y la protección de datos, y pide que el profesorado reciba la formación digital necesaria. El [Esquema Nacional de Seguridad (ENS, Real Decreto 311/2022)](https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191) se aplica a todo el sector público, incluida la Administración educativa, y la propia Conselleria trabaja su adecuación desde [Ciberseguretat edu](https://portal.edu.gva.es/ciberseguretatedu/es/iniciativas/).
 
     Por último, la Agencia Española de Protección de Datos (AEPD) desaconseja tratar datos del alumnado con cuentas o aplicaciones personales. En sus [criterios para centros educativos](https://www.aepd.es/infografias/criterios-tratamiento-datos-personales-centros-educativos.pdf) indica que el profesorado debe usar únicamente las plataformas que haya dispuesto el responsable del tratamiento, y que las comunicaciones con las familias deben hacerse por los medios corporativos, habitualmente la plataforma educativa o el correo del centro. En el [informe sobre aplicaciones que almacenan datos en la nube ajenas a las plataformas educativas](https://www.aepd.es/sites/default/files/2019-09/guia-orientaciones-apps-datos-alumnos.pdf), recomienda primar la plataforma del centro y no crear canales paralelos. Usar la identidad digital corporativa, con su contraseña y el MFA, no es solo una costumbre cómoda: es la forma de cumplir las instrucciones de inicio de curso, de proteger los datos del alumnado y del claustro, y de trabajar con las herramientas que la Conselleria pone a disposición de los centros.
 
-## Lista de contactos y foto de perfil
+## Tarea online
 
 !!! abstract "En este apartado"
 
@@ -176,5 +173,9 @@ La identidad digital es la cuenta corporativa con la que el profesorado entra en
     6. Pon la foto de perfil de Microsoft 365 con la cuenta @edu.gva.es, desde Outlook en la web o desde Mi cuenta.
     7. Haz una sola captura en la que se vean la lista creada y la foto de perfil arriba a la derecha, y difumina las direcciones de correo antes de guardarla.
     8. Entrega esa imagen en el curso de Aules Docent del seminario.
+
+    !!! warning "Qué no debe contener la entrega"
+
+        La captura no incluye direcciones de correo legibles, nombres del alumnado ni otros datos personales. Las direcciones de la lista se difuminan antes de guardar la imagen.
 
     La lista de contactos es un grupo personal del propio buzón. El grupo de correo del claustro, en cambio, se actualiza desde ITACA y el docente no puede crearlo.
